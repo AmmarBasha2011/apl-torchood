@@ -1,0 +1,20 @@
+{
+  "name": "torchood",
+  "package": "torchood",
+  "version": "1.0.0",
+  "title": "مكتبة torchood — مكتبة torchood للغة APL للغة APL",
+  "description": "مكتبة torchood للغة APL. كلمات عربية للغة APL تلف حزمة torchood.",
+  "entry": "torchood_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "torchood"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "torchood"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-torchood"
+}
